@@ -1,3 +1,4 @@
+pub mod aggregate;
 pub mod backend;
 pub mod command;
 pub mod domain;
