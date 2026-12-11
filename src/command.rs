@@ -18,6 +18,7 @@ pub enum Command {
     ProjectInfo { path: String },
     NetlistExport { path: String },
     PcbNetlistExport { path: String },
+    NetlistDiff { schematic: String, pcb: String },
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
