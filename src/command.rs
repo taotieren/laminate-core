@@ -17,6 +17,7 @@ pub enum Command {
     Health,
     ProjectInfo { path: String },
     NetlistExport { path: String },
+    PcbNetlistExport { path: String },
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

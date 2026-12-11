@@ -10,8 +10,8 @@ use crate::{
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct NetlistPinDef {
     pub number: String,
-    pub x: f64,
-    pub y: f64,
+    pub x: Option<f64>,
+    pub y: Option<f64>,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -200,8 +200,8 @@ mod tests {
             y: None,
             pins: vec![NetlistPinDef {
                 number: "1".into(),
-                x: 0.0,
-                y: 0.0,
+                x: Some(0.0),
+                y: Some(0.0),
             }],
         });
         netlist.add_net("VCC");
