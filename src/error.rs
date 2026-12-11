@@ -6,6 +6,8 @@ pub enum EdaError {
     Unsupported(String),
     #[error("invalid command: {0}")]
     InvalidCommand(String),
+    #[error("invalid parameter: {0}")]
+    InvalidParameter(String),
     #[error("backend error: {0}")]
     Backend(String),
     #[error("empty name: {0}")]
